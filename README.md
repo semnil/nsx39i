@@ -2,7 +2,7 @@
 
 [日本語](README.ja.md)
 
-A command-line tool for the MSX-39 (Pocket Miku) on OS X.
+A command-line tool for the NSX-39 (Pocket Miku) on OS X.
 
 ## Read binary data from standard input
 
