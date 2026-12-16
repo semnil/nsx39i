@@ -1,34 +1,35 @@
-nsx39i
-======
+# nsx39i
 
-Command line tool for the MSX-39(Pocket Miku) with the OS X.
+[日本語](README.ja.md)
 
+A command-line tool for the MSX-39 (Pocket Miku) on OS X.
 
-usages
-------
+## Read binary data from standard input
 
-1) binary from stdin
+```text
+$ echo -en "\x90\x3c\x64" | nsx39i
+$ echo -en "\x90\x3c\0" | nsx39i
+```
 
-    $ echo -en "\x90\x3c\x64" | nsx39i
-    $ echo -en "\x90\x3c\0" | nsx39i
+## Read binary data from a file
 
+```text
+$ nsx39i -s some_file_path
+```
 
-2) binary from stdin
+## Pass hexadecimal bytes as an argument
 
-    $ nsx39i -s some_file_path
+```text
+$ nsx39i -S "90 3c 64"
+$ nsx39i -S "903c00"
+```
 
+## Enter hexadecimal bytes interactively
 
-3) hex string in parameter
-
-    $ nsx39i -S "90 3c 64"
-    $ nsx39i -S "903c00"
-
-
-4) hex string from stdin(interactive)
-
-    $ nsx39i -S
-    > 903c64
-    > 90 3c 00
-    > q
-    bye.
-    $ 
+```text
+$ nsx39i -S
+> 903c64
+> 90 3c 00
+> q
+bye.
+```
